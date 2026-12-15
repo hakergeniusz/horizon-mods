@@ -37,4 +37,9 @@ published = "2026-12-15"
 game = "26.3"
 file = "freecam-0.4.0.hmod"
 sha256 = "6b5d314ec48d7983b6a9063f1d848ab73d4fb2be8b64cccac789ee6854e4bc53"
+signature = """
+untrusted comment: signature from rsign secret key
+RUR4cJC6Jj3EWEQi3wC2M0UrWHhreNIWKxnfuvLVFmLJyJNmi/l+tJtGs6Rs7MnOLOzq8wBCfGfKBX2+DugO7m3l17kw0m060go=
+trusted comment: timestamp:1797348960	file:freecam-0.4.0.hmod	prehashed
+mfx41hCUuOSniBnrEYRmkqW1HLHnubanrIEi4yw1ZNob6TQWUzWuwH1aWV7K9N8T/cL9Q4Kjb4sWR1MkNQfqBQ=="""
 changelog = """Reactivates the archived id as a native .hmod: the 0.1.0 entry was an .hnmod and froze with the native-v1 catalogue. 0.4.0 is the 0.3.x hmod port re-cut for Horizon 7ec3f5b (2026-12-13) - same F4 freecam, tripods and settings, reading stored settings through Game::setting where the wider stored_setting read narrowed. Brain crate compiles against the 7ec3f5b SDK (20/20 tests), cargo horizon-mod check passes on the package, and the launcher native-build compiles all 11 mixin helpers against the 7ec3f5b prebuilt game (native-7ec3f5b-d9a30cea929c)."""
