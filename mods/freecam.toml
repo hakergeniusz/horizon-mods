@@ -29,6 +29,7 @@ source = "https://github.com/hakergeniusz/freecam"
 icon = "icons/freecam.png"
 categories = ["utility"]
 tags = ["freecam", "camera", "spectator", "tripod", "port"]
+key = "RWR4cJC6Jj3EWGi26o29Rs3hAIPWqf8koFdXV4bBLF/Tm84QPfRAYjO5"
 
 [[versions]]
 version = "0.4.0"
